@@ -16,12 +16,12 @@ export const testimonials = [
     genre: "Brand & Portrait",
   },
   {
-    id: 3,
-    name: "Neha Yadav",
+    id: 6,
+    name: "Shweta",
     quote:
-      "Working with Sandeep has been an absolute pleasure. He is highly professional and demonstrates exceptional attention to detail. We truly enjoyed collaborating with him.",
+      "Sandy did a wonderful job with Maya’s pet photography! Patient, gentle, and never rushed, Sandy made Maya feel comfortable and captured lovely candid moments that truly reflected her personality. The final photos show genuine love and passion. Highly recommend Sandy to anyone wanting to capture cherished memories of their furry companions! ❤️🐾",
     profile: "Corporate Professional",
-    genre: "Corporate",
+    genre: "Pet",
   },
   {
     id: 4,
@@ -38,5 +38,13 @@ export const testimonials = [
       "Had a great experience with my pet’s birthday cum family photoshoot. Sandeep and his team were super patient and supportive throughout shoot time. Very beautiful naturally in element photos were shot.",
     profile: "Investment Banker",
     genre: "Pet & Family",
+  },
+  {
+    id: 3,
+    name: "Neha Yadav",
+    quote:
+      "Working with Sandeep has been an absolute pleasure. He is highly professional and demonstrates exceptional attention to detail. We truly enjoyed collaborating with him.",
+    profile: "Corporate Professional",
+    genre: "Corporate",
   },
 ];

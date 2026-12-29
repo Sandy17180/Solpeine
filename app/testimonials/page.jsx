@@ -46,7 +46,7 @@ export default function TestimonialsPage() {
           </p>
         </div>
 
-        {/* 2. Client Stories Grid (All 5 Unique Testimonials, Zero Repetition) */}
+        {/* 2. Client Stories Grid (All 6 Unique Testimonials, Zero Repetition) */}
         <div className="max-w-6xl mx-auto mb-20">
           <div className="flex flex-wrap justify-center gap-6 sm:gap-8">
             {testimonials.map((testimonial, index) => (
